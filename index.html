@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda HTML, CSS e JavaScript na prática com CodeOrbit.">
+  <title>CodeOrbit | Seu universo de programação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">\n  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#" aria-label="CodeOrbit - início"><span class="brand-name">Code<span>Orbit</span></span></a>
+    <div class="tag">Seu universo de programação · Aprenda fazendo</div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">CODEORBIT · MISSÃO 01 · FUNDAMENTOS DA WEB</div>
+      <h1>Explore o universo da programação com <em>CodeOrbit.</em></h1>
+      <p>Aprenda HTML, CSS e JavaScript de forma prática. Explore cada recurso, edite exemplos e veja as mudanças em tempo real. Escolha uma aula, edite o código e veja o resultado ao lado.</p>
+    </section>
+    <section class="layout">
+      <aside class="sidebar">
+        <div class="side-title">CATEGORIAS</div>
+        <div class="category-nav" id="categoryNav" aria-label="Categorias de aprendizado">
+          <button class="category-btn active" data-category="HTML" type="button">HTML</button>
+          <button class="category-btn" data-category="CSS" type="button">CSS</button>
+          <button class="category-btn" data-category="JS" type="button">JS</button>
+        </div>
+        <div class="side-title lesson-heading">AULAS DA CATEGORIA</div>
+        <nav id="lessonNav" aria-label="Aulas da categoria selecionada"></nav>
+      </aside>
+      <div class="content">
+        <section class="lesson" aria-live="polite">
+          <div class="lesson-kicker" id="lessonKicker">AULA 01 / DOCUMENTO</div>
+          <h2 id="lessonTitle">Estrutura HTML</h2>
+          <p id="lessonDescription"></p>
+          <div><span class="syntax" id="lessonSyntax"></span></div>
+          <div class="tip" id="lessonTip"></div>
+          <div class="catalog" id="lessonTags"></div>
+        </section>
+        <section class="workbench">
+          <div class="editor">
+            <div class="bar"><span>✦ EDITOR DE CÓDIGO</span><small>HTML</small></div>
+            <textarea id="codeEditor" spellcheck="false" aria-label="Editor de código"></textarea>
+            <div class="actions">
+              <button class="action primary" id="runBtn">▶ Executar exemplo</button>
+              <button class="action" id="resetBtn">↺ Restaurar</button>
+            </div>
+          </div>
+          <div class="preview">
+            <div class="bar"><span>◉ RESULTADO AO VIVO</span><small>PRÉ-VISUALIZAÇÃO</small></div>
+            <iframe id="resultFrame" title="Prévia do exemplo de código" sandbox="allow-scripts"></iframe>
+            <div class="preview-note">Edite o código e clique em “Executar exemplo” para atualizar a prévia.</div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer>
+    CODEORBIT · SEU UNIVERSO DE PROGRAMAÇÃO.
+    <span class="dev-credit">Desenvolvido por
+      <a href="https://www.instagram.com/dev_okyak/?hl=pt-br"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram de Kayko, desenvolvedor do CodeOrbit">Kayko</a>
+    </span>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+CODEORBIT — SEU UNIVERSO DE PROGRAMAÇÃO
+
+Desenvolvedor: Kayko
+Instagram: https://www.instagram.com/dev_okyak/?hl=pt-br
+
+Identidade:
+- Marca textual: CodeOrbit.
+- Slogan: Seu universo de programação.
+- Nome exibido no cabeçalho em texto, sem imagem ou ícone de logo.
+
+Estrutura:
+- index.html: estrutura da página e marca textual.
+- style.css: aparência e layout.
+- script.js: aulas, categorias, navegação, editor e pré-visualização.
+
+Conteúdo:
+- HTML: 28 aulas
+- CSS: 8 aulas
+- JavaScript: 6 aulas
+- Total: 42 aulas
+
+Como executar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Escolha HTML, CSS ou JS.
+4. Selecione uma aula, edite o exemplo e clique em Executar exemplo.
